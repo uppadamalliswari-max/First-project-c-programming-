@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int sumofall(){
+    int n;
+    printf("How many elements you want to store in an array: ");
+    scanf("%d", &n);
+ 
+int sum = 0;
+
+int array[n];
+    
+    printf("Input %d elements in the array: \n", n);
+    for(int i=0; i<n; i++){
+        printf("Element - %d: ",i);
+        scanf("%d", &array[i]);
+        sum = sum + array[i];
+    }
+    printf("Sum of all elements stored in the array: %d", sum);
+}
+int main()
+{
+    sumofall();
+ 
+    return 0;
+}
